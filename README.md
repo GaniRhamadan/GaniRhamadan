@@ -1,5 +1,5 @@
 <h1 align="center">Hi Gani Rhamadan</h1>
-<h3 align="center">A passionate junior developer from India</h3>
+<h3 align="center">A passionate junior developer from Indonesia</h3>
 
 - 🔭 I’m currently working on [Warga Lapor](https://wargalapor.sentinelofc.web.id/)
 
