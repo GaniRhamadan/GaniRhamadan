@@ -1,133 +1,161 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 220" width="820" height="220" role="img" aria-label="Gani Rhamadan — Junior Mobile and Web Developer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 240" width="820" height="240" role="img" aria-label="Gani Rhamadan — Junior Mobile and Web Developer">
   <defs>
-    <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0b1220"/>
-      <stop offset="55%" stop-color="#111c33"/>
-      <stop offset="100%" stop-color="#0d1729"/>
-    </linearGradient>
-
-    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#4de1c1"/>
-      <stop offset="65%" stop-color="#7aa2f7"/>
-      <stop offset="100%" stop-color="#7aa2f7" stop-opacity="0"/>
-    </linearGradient>
-
-    <linearGradient id="beamSweep" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#4de1c1" stop-opacity="0"/>
-      <stop offset="45%" stop-color="#4de1c1" stop-opacity="0.95"/>
-      <stop offset="75%" stop-color="#7aa2f7" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#7aa2f7" stop-opacity="0"/>
-    </linearGradient>
-
-    <linearGradient id="waveAccent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#4de1c1" stop-opacity="0.16"/>
-      <stop offset="50%" stop-color="#7aa2f7" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#4de1c1" stop-opacity="0.06"/>
-    </linearGradient>
-
-    <filter id="softGlow" x="-15%" y="-15%" width="130%" height="130%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
+    <filter id="dotGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="1.6" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-
-    <clipPath id="cardClip">
-      <rect x="10" y="10" width="800" height="200" rx="16"/>
-    </clipPath>
   </defs>
 
   <style>
-    .title {
+    .serif-name {
+      font-family: Georgia, 'Times New Roman', 'Noto Serif', serif;
+    }
+    .serif-role {
+      font-family: Georgia, 'Times New Roman', 'Noto Serif', serif;
+    }
+    .sans-sub {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
     }
-    .mono {
-      font-family: 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    .iso-label {
+      font-family: 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      letter-spacing: 2px;
     }
   </style>
 
-  <!-- Main Card -->
-  <rect x="10" y="10" width="800" height="200" rx="16" fill="url(#heroBg)" stroke="#1e2d47" stroke-width="1.5"/>
+  <!-- Minimalist Dark Card -->
+  <rect x="10" y="10" width="800" height="220" rx="14" fill="#111316" stroke="#262b33" stroke-width="1.2"/>
 
-  <!-- Subtle Animated Bottom Horizon Wave -->
-  <g clip-path="url(#cardClip)">
-    <path d="M10 182 Q 210 162 410 180 T 810 174 L 810 210 L 10 210 Z" fill="url(#waveAccent)">
-      <animate attributeName="d"
-        values="M10 182 Q 210 162 410 180 T 810 174 L 810 210 L 10 210 Z;
-                M10 176 Q 210 194 410 174 T 810 184 L 810 210 L 10 210 Z;
-                M10 182 Q 210 162 410 180 T 810 174 L 810 210 L 10 210 Z"
-        dur="9s" repeatCount="indefinite"/>
-    </path>
+  <!-- Left Content: Editorial Typography -->
+  <text x="52" y="110" font-size="40" font-weight="700" fill="#f5f5f5" class="serif-name">Gani Rhamadan</text>
+
+  <!-- Hand-drawn Underline with Draw Animation -->
+  <path d="M50 124 Q 150 119 250 122 T 378 121" fill="none" stroke="#f0f0f0" stroke-width="2.6" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="0">
+    <animate attributeName="stroke-dashoffset" values="100;0;0;100" keyTimes="0;0.18;0.92;1" dur="9s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="381" cy="121" r="1.4" fill="#f0f0f0" opacity="0.85"/>
+
+  <text x="52" y="156" font-size="20" fill="#e5e7eb" class="serif-role">Junior Mobile &amp; Web Developer</text>
+  <text x="52" y="182" font-size="13" fill="#9ca3af" class="sans-sub">Building Heistay (Web &amp; Mobile) and Warga Lapor apps.</text>
+
+  <!-- Right Content: Animated 3-Layer Isometric Architecture -->
+  <g transform="translate(650, 122)">
+
+    <!-- Vertical Dashed Connectors -->
+    <g stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3" opacity="0.75">
+      <line x1="-88" y1="-48" x2="-88" y2="52"/>
+      <line x1="88" y1="-48" x2="88" y2="52"/>
+      <line x1="0" y1="0" x2="0" y2="96"/>
+    </g>
+
+    <!-- Traveling Data Pulses on Connectors -->
+    <polygon points="0,-4 4,0 0,4 -4,0" fill="#ffffff" filter="url(#dotGlow)">
+      <animateTransform attributeName="transform" type="translate" values="-88 -42; -88 46; -88 -42" dur="4.2s" repeatCount="indefinite"/>
+    </polygon>
+    <polygon points="0,-3 3,0 0,3 -3,0" fill="#d1d5db" filter="url(#dotGlow)">
+      <animateTransform attributeName="transform" type="translate" values="88 46; 88 -42; 88 46" dur="4.8s" repeatCount="indefinite"/>
+    </polygon>
+
+    <!-- ================= BOTTOM LAYER: BACKEND ================= -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 46; 0 42; 0 46" dur="4.6s" repeatCount="indefinite"/>
+
+      <!-- Isometric Slab -->
+      <polygon points="0,-44 88,0 0,44 -88,0" fill="#14171c" stroke="#e5e7eb" stroke-width="1.3"/>
+      <polyline points="-88,0 0,44 88,0" fill="none" stroke="#9ca3af" stroke-width="1" transform="translate(0,4)"/>
+      <line x1="-88" y1="0" x2="-88" y2="4" stroke="#9ca3af" stroke-width="1"/>
+      <line x1="0" y1="44" x2="0" y2="48" stroke="#9ca3af" stroke-width="1"/>
+      <line x1="88" y1="0" x2="88" y2="4" stroke="#9ca3af" stroke-width="1"/>
+
+      <!-- Label -->
+      <text x="-48" y="21" font-size="8.5" fill="#d1d5db" class="iso-label" transform="rotate(26.5, -48, 21)">BACKEND</text>
+
+      <!-- Database Cylinder Wireframe -->
+      <g stroke="#f3f4f6" stroke-width="1.15" fill="#14171c">
+        <path d="M-12,-14 v16 a13,6 0 0,0 26,0 v-16"/>
+        <ellipse cx="1" cy="-14" rx="13" ry="6"/>
+        <path d="M-12,-6 a13,6 0 0,0 26,0" fill="none"/>
+      </g>
+
+      <!-- API Cube Wireframe -->
+      <g transform="translate(32, -8)" stroke="#e5e7eb" stroke-width="1.1" fill="#14171c">
+        <polygon points="0,-9 9,-4 0,1 -9,-4"/>
+        <polygon points="-9,-4 0,1 0,10 -9,5"/>
+        <polygon points="9,-4 0,1 0,10 9,5"/>
+      </g>
+    </g>
+
+    <!-- ================= MIDDLE LAYER: WEB ================= -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 -2; 0 -6; 0 -2" dur="4.2s" repeatCount="indefinite"/>
+
+      <!-- Isometric Slab -->
+      <polygon points="0,-44 88,0 0,44 -88,0" fill="#16191f" stroke="#f3f4f6" stroke-width="1.4"/>
+      <polyline points="-88,0 0,44 88,0" fill="none" stroke="#9ca3af" stroke-width="1" transform="translate(0,4)"/>
+      <line x1="-88" y1="0" x2="-88" y2="4" stroke="#9ca3af" stroke-width="1"/>
+      <line x1="0" y1="44" x2="0" y2="48" stroke="#9ca3af" stroke-width="1"/>
+      <line x1="88" y1="0" x2="88" y2="4" stroke="#9ca3af" stroke-width="1"/>
+
+      <!-- Label -->
+      <text x="-44" y="21" font-size="8.5" fill="#e5e7eb" class="iso-label" transform="rotate(26.5, -44, 21)">WEB</text>
+
+      <!-- Connected Micro-Cubes (React / Next / Laravel Nodes) -->
+      <g stroke="#d1d5db" stroke-width="1" stroke-dasharray="2.5 2.5" fill="none">
+        <polygon points="0,-16 26,-2 0,12 -26,-2"/>
+      </g>
+      <g transform="translate(0, -16)" stroke="#ffffff" stroke-width="1.1" fill="#16191f">
+        <polygon points="0,-6 6,-3 0,0 -6,-3"/>
+        <polygon points="-6,-3 0,0 0,6 -6,3"/>
+        <polygon points="6,-3 0,0 0,6 6,3"/>
+      </g>
+      <g transform="translate(-26, -2)" stroke="#ffffff" stroke-width="1.1" fill="#16191f">
+        <polygon points="0,-6 6,-3 0,0 -6,-3"/>
+        <polygon points="-6,-3 0,0 0,6 -6,3"/>
+        <polygon points="6,-3 0,0 0,6 6,3"/>
+      </g>
+      <g transform="translate(26, -2)" stroke="#ffffff" stroke-width="1.1" fill="#16191f">
+        <polygon points="0,-6 6,-3 0,0 -6,-3"/>
+        <polygon points="-6,-3 0,0 0,6 -6,3"/>
+        <polygon points="6,-3 0,0 0,6 6,3"/>
+      </g>
+      <g transform="translate(0, 12)" stroke="#ffffff" stroke-width="1.1" fill="#16191f">
+        <polygon points="0,-6 6,-3 0,0 -6,-3"/>
+        <polygon points="-6,-3 0,0 0,6 -6,3"/>
+        <polygon points="6,-3 0,0 0,6 6,3"/>
+      </g>
+    </g>
+
+    <!-- ================= TOP LAYER: MOBILE ================= -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 -50; 0 -55; 0 -50" dur="3.8s" repeatCount="indefinite"/>
+
+      <!-- Isometric Slab -->
+      <polygon points="0,-44 88,0 0,44 -88,0" fill="#191d24" stroke="#ffffff" stroke-width="1.5"/>
+      <polyline points="-88,0 0,44 88,0" fill="none" stroke="#9ca3af" stroke-width="1" transform="translate(0,4)"/>
+      <line x1="-88" y1="0" x2="-88" y2="4" stroke="#9ca3af" stroke-width="1"/>
+      <line x1="0" y1="44" x2="0" y2="48" stroke="#9ca3af" stroke-width="1"/>
+      <line x1="88" y1="0" x2="88" y2="4" stroke="#9ca3af" stroke-width="1"/>
+
+      <!-- Label -->
+      <text x="-48" y="21" font-size="8.5" fill="#f9fafb" class="iso-label" transform="rotate(26.5, -48, 21)">MOBILE</text>
+
+      <!-- Isometric Smartphone Wireframe -->
+      <g stroke="#ffffff" stroke-width="1.2" fill="#191d24">
+        <polygon points="-14,-18 8,-29 22,-22 0,-11"/>
+        <polygon points="-11,-17 7,-26 17,-21 -1,-12" fill="#232832"/>
+      </g>
+
+      <!-- UI Component Network Diamond -->
+      <g transform="translate(32, -2)" stroke="#e5e7eb" stroke-width="1" fill="#191d24">
+        <polygon points="0,-10 12,-4 0,2 -12,-4" fill="none" stroke-dasharray="2 2"/>
+        <rect x="-2.5" y="-12.5" width="5" height="5"/>
+        <rect x="9.5" y="-6.5" width="5" height="5"/>
+        <rect x="-14.5" y="-6.5" width="5" height="5"/>
+        <rect x="-2.5" y="-0.5" width="5" height="5"/>
+      </g>
+    </g>
+
   </g>
-
-  <!-- Left Content: Identity -->
-  <rect x="40" y="32" width="148" height="26" rx="6" fill="#131f36" stroke="#263859" stroke-width="1"/>
-  <circle cx="55" cy="45" r="3.5" fill="#4de1c1">
-    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
-  </circle>
-  <text x="66" y="49" font-size="11.5" fill="#cbd5e1" class="mono">@GaniRhamadan</text>
-
-  <rect x="196" y="32" width="98" height="26" rx="6" fill="#0f2428" stroke="#1d4d4b" stroke-width="1"/>
-  <text x="245" y="49" text-anchor="middle" font-size="10.5" font-weight="600" fill="#4de1c1" class="mono">INDONESIA</text>
-
-  <text x="40" y="106" font-size="38" font-weight="800" letter-spacing="-0.5" fill="#f8fafc" class="title">
-    Hi, I'm <tspan fill="#4de1c1">Gani Rhamadan</tspan>
-  </text>
-
-  <!-- Animated Accent Underline -->
-  <rect x="40" y="118" width="220" height="3" rx="1.5" fill="url(#accentLine)">
-    <animate attributeName="width" values="170;280;170" dur="5s" repeatCount="indefinite"/>
-  </rect>
-
-  <text x="40" y="149" font-size="15.5" font-weight="500" fill="#e2e8f0" class="title">
-    Junior Mobile &amp; Web Developer
-  </text>
-  <text x="40" y="173" font-size="12.5" fill="#94a3b8" class="mono">
-    Building <tspan fill="#4de1c1">Heistay (Web &amp; Mobile)</tspan> · <tspan fill="#cbd5e1">Warga Lapor</tspan>
-  </text>
-
-  <!-- Right Content: Mini Developer Focus Card -->
-  <rect x="526" y="32" width="256" height="156" rx="12" fill="#0c1526" stroke="#223352" stroke-width="1.2"/>
-
-  <!-- Card Header -->
-  <circle cx="545" cy="50" r="4" fill="#ff5f56"/>
-  <circle cx="559" cy="50" r="4" fill="#ffbd2e"/>
-  <circle cx="573" cy="50" r="4" fill="#27c93f"/>
-  <text x="766" y="54" text-anchor="end" font-size="10.5" fill="#64748b" class="mono">dev.profile</text>
-  <line x1="526" y1="66" x2="782" y2="66" stroke="#1b2942" stroke-width="1"/>
-
-  <!-- Orbit Emblem + Animated Code Bars -->
-  <g transform="translate(566, 108)">
-    <circle cx="0" cy="0" r="24" fill="#101d34" stroke="#253a5e" stroke-width="1.2"/>
-    <circle cx="0" cy="0" r="24" fill="none" stroke="#4de1c1" stroke-width="1.8" pathLength="100" stroke-dasharray="28 72" stroke-linecap="round">
-      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="5s" repeatCount="indefinite"/>
-    </circle>
-    <text x="0" y="5" text-anchor="middle" font-size="14" font-weight="700" fill="#4de1c1" class="mono">&lt;/&gt;</text>
-  </g>
-
-  <rect x="604" y="88" width="110" height="6" rx="3" fill="#4de1c1" opacity="0.85">
-    <animate attributeName="width" values="90;150;90" dur="4s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="604" y="104" width="142" height="6" rx="3" fill="#7aa2f7" opacity="0.85">
-    <animate attributeName="width" values="145;85;145" dur="4.6s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="604" y="120" width="96" height="6" rx="3" fill="#bb9af7" opacity="0.85">
-    <animate attributeName="width" values="70;132;70" dur="3.8s" repeatCount="indefinite"/>
-  </rect>
-
-  <!-- Stack Pills -->
-  <rect x="542" y="148" width="68" height="24" rx="6" fill="#13223b" stroke="#263c61" stroke-width="1"/>
-  <text x="576" y="164" text-anchor="middle" font-size="11" fill="#4de1c1" class="mono">Flutter</text>
-
-  <rect x="618" y="148" width="70" height="24" rx="6" fill="#13223b" stroke="#263c61" stroke-width="1"/>
-  <text x="653" y="164" text-anchor="middle" font-size="11" fill="#7aa2f7" class="mono">Laravel</text>
-
-  <rect x="696" y="148" width="70" height="24" rx="6" fill="#13223b" stroke="#263c61" stroke-width="1"/>
-  <text x="731" y="164" text-anchor="middle" font-size="11" fill="#cbd5e1" class="mono">React</text>
-
-  <!-- Traveling Border Beam -->
-  <rect x="10" y="10" width="800" height="200" rx="16" fill="none" stroke="url(#beamSweep)" stroke-width="2" pathLength="1000" stroke-dasharray="210 790" stroke-linecap="round" filter="url(#softGlow)">
-    <animate attributeName="stroke-dashoffset" from="1000" to="0" dur="6.5s" repeatCount="indefinite"/>
-  </rect>
 </svg>
