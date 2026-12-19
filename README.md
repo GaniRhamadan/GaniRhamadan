@@ -71,3 +71,9 @@
     <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/GaniRhamadan/GaniRhamadan/output/pacman-contribution-graph.svg" />
   </picture>
 </p>
+
+## 📅 Contribution Calendar
+
+<p align="center">
+  <img src="./assets/isometric-calendar.svg" alt="3D Isometric Contribution Calendar" width="100%" />
+</p>
