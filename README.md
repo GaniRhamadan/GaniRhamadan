@@ -64,15 +64,5 @@
   <img src="https://streak-stats.demolab.com?user=GaniRhamadan&theme=tokyonight&hide_border=true" alt="streak" />
 </p>
 
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GaniRhamadan/GaniRhamadan/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GaniRhamadan/GaniRhamadan/output/github-snake.svg" />
-    <img alt="snake" src="https://raw.githubusercontent.com/GaniRhamadan/GaniRhamadan/output/github-snake.svg" />
-  </picture>
-</p>
-
 <!-- Footer gelombang -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&customColorList=12,20,24&section=footer" alt="footer" />
