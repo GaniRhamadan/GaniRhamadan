@@ -1,5 +1,7 @@
-<!-- Banner gelombang animasi -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=12,20,24&text=Hi%2C%20I'm%20Gani%20Rhamadan&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Junior%20Developer%20from%20Indonesia&descSize=20&descAlignY=58" alt="banner" />
+<!-- Hero Banner -->
+<p align="center">
+  <img width="100%" src="./assets/banner.svg" alt="Hi, I'm Gani Rhamadan — Junior Mobile & Web Developer" />
+</p>
 
 <div align="center">
 
@@ -67,6 +69,3 @@
 <p align="center">
   <img src="./assets/terminal.svg" alt="Gani Rhamadan animated developer terminal" width="100%" />
 </p>
-
-<!-- Footer gelombang -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&customColorList=12,20,24&section=footer" alt="footer" />

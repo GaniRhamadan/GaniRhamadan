@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 200" width="820" height="200" role="img" aria-label="Gani Rhamadan — Junior Mobile and Web Developer">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="55%" stop-color="#111c33"/>
+      <stop offset="100%" stop-color="#0d1729"/>
+    </linearGradient>
+
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4de1c1" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#4de1c1" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#7aa2f7" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="beamSweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4de1c1" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#4de1c1" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#7aa2f7" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+  </style>
+
+  <!-- Main Card -->
+  <rect x="10" y="10" width="800" height="180" rx="16" fill="url(#heroBg)" stroke="#1e2d47" stroke-width="1.5"/>
+
+  <!-- Subtle Geometric Orbit Accent (Right Side) -->
+  <g opacity="0.28">
+    <circle cx="715" cy="100" r="64" fill="none" stroke="#4de1c1" stroke-width="1" stroke-dasharray="6 8">
+      <animateTransform attributeName="transform" type="rotate" from="0 715 100" to="360 715 100" dur="32s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="715" cy="100" r="44" fill="none" stroke="#7aa2f7" stroke-width="1" stroke-dasharray="4 6">
+      <animateTransform attributeName="transform" type="rotate" from="360 715 100" to="0 715 100" dur="22s" repeatCount="indefinite"/>
+    </circle>
+    <text x="715" y="106" text-anchor="middle" font-size="22" fill="#4de1c1" class="mono">&lt;/&gt;</text>
+  </g>
+
+  <!-- Animated Top-Left Handle Pill -->
+  <rect x="44" y="34" width="166" height="26" rx="6" fill="#131f36" stroke="#263859" stroke-width="1"/>
+  <circle cx="59" cy="47" r="3.5" fill="#4de1c1">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="70" y="51" font-size="12" fill="#94a3b8" class="mono">@GaniRhamadan</text>
+
+  <!-- Name & Role -->
+  <text x="44" y="106" font-size="40" font-weight="800" letter-spacing="-0.5" fill="#f8fafc" class="title">
+    Hi, I'm <tspan fill="#4de1c1">Gani Rhamadan</tspan>
+  </text>
+
+  <!-- Animated Accent Underline -->
+  <rect x="44" y="118" width="240" height="2.5" rx="1.25" fill="url(#accentLine)">
+    <animate attributeName="width" values="180;280;180" dur="5s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="44" y="148" font-size="15.5" fill="#cbd5e1" class="title">
+    Junior Mobile &amp; Web Developer from Indonesia
+  </text>
+  <text x="44" y="170" font-size="12.5" fill="#64748b" class="mono">
+    Building Heistay (Web &amp; Mobile) · Warga Lapor
+  </text>
+
+  <!-- Traveling Border Beam -->
+  <rect x="10" y="10" width="800" height="180" rx="16" fill="none" stroke="url(#beamSweep)" stroke-width="2" pathLength="1000" stroke-dasharray="190 810" stroke-linecap="round" filter="url(#softGlow)">
+    <animate attributeName="stroke-dashoffset" from="1000" to="0" dur="7s" repeatCount="indefinite"/>
+  </rect>
+</svg>
