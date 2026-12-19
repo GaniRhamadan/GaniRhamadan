@@ -3,16 +3,12 @@
   <img width="100%" src="./assets/banner.svg" alt="Hi, I'm Gani Rhamadan — Junior Mobile & Web Developer" />
 </p>
 
-<div align="center">
-
 <!-- Teks mengetik animasi -->
-<a href="https://github.com/GaniRhamadan">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=4DE1C1&center=true&vCenter=true&width=640&lines=Mobile+%26+Web+Developer;Flutter+%7C+Laravel+%7C+React+%7C+Kotlin;Membangun+aplikasi+yang+berguna+%F0%9F%9A%80;%22It+works+on+my+machine%22+%F0%9F%98%8E" alt="Typing SVG" />
-</a>
-
-</div>
-
-<br/>
+<p align="center">
+  <a href="https://github.com/GaniRhamadan">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=4DE1C1&center=true&vCenter=true&width=640&height=36&lines=Mobile+%26+Web+Developer;Flutter+%7C+Laravel+%7C+React+%7C+Kotlin;Membangun+aplikasi+yang+berguna+%F0%9F%9A%80;%22It+works+on+my+machine%22+%F0%9F%98%8E" alt="Typing SVG" />
+  </a>
+</p>
 
 <!-- Dua kolom: info kiri, animasi kanan -->
 <table>
@@ -20,8 +16,6 @@
 <td valign="top" width="55%">
 
 <img src="https://komarev.com/ghpvc/?username=GaniRhamadan&label=Profile+views&color=0e75b6&style=flat" alt="views" />
-
-<br/><br/>
 
 - 🔭 Sedang mengerjakan **Heistay (Website & Mobile)** & **[Warga Lapor](https://wargalapor.sentinelofc.web.id/)**
 - 🌱 Sedang belajar **Flutter, React Native, Laravel, Next.js**
@@ -37,8 +31,6 @@
 </td>
 </tr>
 </table>
-
-<br/>
 
 ## 🌐 Connect with me
 
