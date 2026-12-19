@@ -69,3 +69,13 @@
 <p align="center">
   <img src="./assets/terminal.svg" alt="Gani Rhamadan animated developer terminal" width="100%" />
 </p>
+
+## 🕹️ Contribution Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GaniRhamadan/GaniRhamadan/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GaniRhamadan/GaniRhamadan/output/pacman-contribution-graph.svg" />
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/GaniRhamadan/GaniRhamadan/output/pacman-contribution-graph.svg" />
+  </picture>
+</p>
