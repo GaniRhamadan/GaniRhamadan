@@ -64,5 +64,11 @@
   <img src="https://streak-stats.demolab.com?user=GaniRhamadan&theme=tokyonight&hide_border=true" alt="streak" />
 </p>
 
+## 💻 Dev Terminal
+
+<p align="center">
+  <img src="./assets/terminal.svg" alt="Gani Rhamadan animated developer terminal" width="100%" />
+</p>
+
 <!-- Footer gelombang -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&customColorList=12,20,24&section=footer" alt="footer" />

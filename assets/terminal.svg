@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 276" width="820" height="276" role="img" aria-label="Gani Rhamadan developer terminal animation">
+  <defs>
+    <linearGradient id="termBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131c31"/>
+      <stop offset="100%" stop-color="#0d1526"/>
+    </linearGradient>
+
+    <clipPath id="cmd1Clip">
+      <rect x="48" y="222" width="0" height="24">
+        <animate attributeName="width" values="0;260;260;0;0" keyTimes="0;0.1;0.31;0.33;1" dur="12s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="cmd2Clip">
+      <rect x="48" y="222" width="0" height="24">
+        <animate attributeName="width" values="0;0;235;235;0;0" keyTimes="0;0.333;0.43;0.64;0.666;1" dur="12s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="cmd3Clip">
+      <rect x="48" y="222" width="0" height="24">
+        <animate attributeName="width" values="0;0;168;168;0" keyTimes="0;0.666;0.75;0.97;1" dur="12s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+  </style>
+
+  <!-- Terminal Window -->
+  <rect x="10" y="8" width="800" height="260" rx="12" fill="url(#termBg)" stroke="#24344d" stroke-width="1.5"/>
+
+  <!-- Title Bar -->
+  <path d="M10 20 a12 12 0 0 1 12 -12 h776 a12 12 0 0 1 12 12 v24 h-800 z" fill="#182238"/>
+  <line x1="10" y1="44" x2="810" y2="44" stroke="#24344d" stroke-width="1"/>
+
+  <!-- Window Controls -->
+  <circle cx="32" cy="26" r="5.5" fill="#ff5f56"/>
+  <circle cx="52" cy="26" r="5.5" fill="#ffbd2e"/>
+  <circle cx="72" cy="26" r="5.5" fill="#27c93f"/>
+  <text x="410" y="30" text-anchor="middle" fill="#7c8fa8" font-size="12" class="mono">gani@dev — ~/GaniRhamadan</text>
+
+  <!-- Static Command Prompt & Output -->
+  <text x="30" y="74" font-size="13" class="mono">
+    <tspan fill="#4de1c1">❯</tspan>
+    <tspan fill="#7aa2f7" dx="6">~/GaniRhamadan</tspan>
+    <tspan fill="#c0caf5" dx="6">cat profile.yml</tspan>
+  </text>
+
+  <text x="30" y="106" font-size="13.5" class="mono">
+    <tspan fill="#7aa2f7">name:</tspan>
+    <tspan fill="#f1f5f9" font-weight="600" dx="14">Gani Rhamadan</tspan>
+  </text>
+  <text x="30" y="130" font-size="13.5" class="mono">
+    <tspan fill="#7aa2f7">role:</tspan>
+    <tspan fill="#cbd5e1" dx="14">Junior Mobile &amp; Web Developer</tspan>
+  </text>
+  <text x="30" y="154" font-size="13.5" class="mono">
+    <tspan fill="#7aa2f7">focus:</tspan>
+    <tspan fill="#4de1c1" dx="6">Warga Lapor</tspan>
+    <tspan fill="#94a3b8"> · PKL Projects</tspan>
+  </text>
+  <text x="30" y="178" font-size="13.5" class="mono">
+    <tspan fill="#7aa2f7">stack:</tspan>
+    <tspan fill="#cbd5e1" dx="6">Flutter · Laravel · React · Kotlin · TS</tspan>
+  </text>
+
+  <!-- Pulsing Status -->
+  <circle cx="35" cy="198" r="4" fill="#9ece6a">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="48" y="202" font-size="13" fill="#9ece6a" class="mono">status: active &amp; building</text>
+
+  <!-- Right Panel: Live Activity / Focus Bars -->
+  <rect x="546" y="62" width="242" height="142" rx="8" fill="#0b1220" stroke="#22314a" stroke-width="1"/>
+  <text x="562" y="83" font-size="11.5" fill="#64748b" class="mono">workspace.activity</text>
+  <circle cx="768" cy="79" r="3.5" fill="#4de1c1">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Bar 1 -->
+  <text x="562" y="108" font-size="11.5" fill="#cbd5e1" class="mono">Flutter / Mobile</text>
+  <rect x="562" y="116" width="208" height="6" rx="3" fill="#18243a"/>
+  <rect x="562" y="116" width="150" height="6" rx="3" fill="#4de1c1">
+    <animate attributeName="width" values="132;172;132" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Bar 2 -->
+  <text x="562" y="142" font-size="11.5" fill="#cbd5e1" class="mono">Laravel / Backend</text>
+  <rect x="562" y="150" width="208" height="6" rx="3" fill="#18243a"/>
+  <rect x="562" y="150" width="138" height="6" rx="3" fill="#7aa2f7">
+    <animate attributeName="width" values="120;158;120" dur="3.6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Bar 3 -->
+  <text x="562" y="176" font-size="11.5" fill="#cbd5e1" class="mono">React / Next.js</text>
+  <rect x="562" y="184" width="208" height="6" rx="3" fill="#18243a"/>
+  <rect x="562" y="184" width="124" height="6" rx="3" fill="#bb9af7">
+    <animate attributeName="width" values="110;148;110" dur="4.8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Divider above live prompt -->
+  <line x1="30" y1="218" x2="788" y2="218" stroke="#1e2d45" stroke-width="1"/>
+
+  <!-- Live Cycling Prompt -->
+  <text x="30" y="244" font-size="13" fill="#4de1c1" class="mono">❯</text>
+
+  <g clip-path="url(#cmd1Clip)">
+    <text x="48" y="244" font-size="13" fill="#e2e8f0" class="mono">flutter run -d android --release</text>
+  </g>
+  <g clip-path="url(#cmd2Clip)">
+    <text x="48" y="244" font-size="13" fill="#e2e8f0" class="mono">php artisan serve --port=8000</text>
+  </g>
+  <g clip-path="url(#cmd3Clip)">
+    <text x="48" y="244" font-size="13" fill="#e2e8f0" class="mono">git push origin main</text>
+  </g>
+
+  <!-- Tracking Blinking Cursor -->
+  <rect x="48" y="232" width="8" height="15" rx="1" fill="#4de1c1">
+    <animate attributeName="x" values="48;304;304;48;48;280;280;48;48;212;212;48" keyTimes="0;0.1;0.31;0.333;0.334;0.43;0.64;0.666;0.667;0.75;0.97;1" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
+  </rect>
+</svg>
