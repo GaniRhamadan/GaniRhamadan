@@ -26,7 +26,7 @@
 </td>
 <td align="center" valign="middle" width="45%">
 
-<img src="./assets/coding-desk.svg" alt="coding animation" width="100%" />
+<img src="./assets/hutao.gif" alt="Hu Tao animated character" width="240" />
 
 </td>
 </tr>
