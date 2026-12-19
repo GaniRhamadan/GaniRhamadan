@@ -21,7 +21,7 @@
 
 <br/><br/>
 
-- 🔭 Sedang mengerjakan **[Warga Lapor](https://wargalapor.sentinelofc.web.id/)** & proyek PKL
+- 🔭 Sedang mengerjakan **Heistay (Website & Mobile)** & proyek PKL
 - 🌱 Sedang belajar **Flutter, React Native, Laravel, Next.js**
 - 💬 Tanya saya soal **JavaScript/TypeScript, React, Mobile Development & UI/UX**
 - 📫 Hubungi saya: **[ganirhamadan@gmail.com](mailto:ganirhamadan@gmail.com)**
