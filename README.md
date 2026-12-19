@@ -47,10 +47,8 @@
 
 ## 🛠️ Languages and Tools
 
-<p>
-  <img src="https://skillicons.dev/icons?i=dart,flutter,php,laravel,js,ts,react,nextjs,kotlin,androidstudio,python,fastapi&perline=12" alt="skills 1" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,mysql,sqlite,nodejs,figma,git,github,vscode,postman,linux&perline=12" alt="skills 2" />
+<p align="center">
+  <img src="./assets/skills.svg" alt="Languages and Tools" width="100%" />
 </p>
 
 ## 📊 GitHub Stats
